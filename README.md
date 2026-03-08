@@ -50,8 +50,8 @@ Verify installation:
 ```bash
 node -v
 npm -v
-git clone https://github.com/your-username/your-backend-project.git
-cd your-backend-project
+git clone https://github.com/Nuel-dev-oi/simple-backend-crud-api.git
+cd simple-backend-crud-api
 npm install
 ```
 Configure your environment
